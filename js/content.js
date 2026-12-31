@@ -128,7 +128,6 @@ window.PORTFOLIO_CONTENT = {
       repos: [
         'ai-studio-hub',
         'music-generator',
-        'jrlabanza-image-generator-core',
         'forge-neo-toolkit',
         'sd-prompt-enhancer',
         'sd-lora-trainer',
@@ -197,8 +196,6 @@ window.PORTFOLIO_CONTENT = {
     'ai-studio-hub':
       'One home for local AI studios - image, voice, video, music and Forge - sharing one graphics card.',
     'music-generator': 'YuE2 songs from lyrics and a style, with an editable score.',
-    'jrlabanza-image-generator-core':
-      'A one-person AI art studio built on Stable Diffusion WebUI Forge Neo.',
     'forge-neo-toolkit':
       'Sixteen custom Forge Neo extensions covering describe, generate, judge, curate, fix and finalize.',
     'office-trivia-web-game':
