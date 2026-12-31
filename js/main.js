@@ -237,14 +237,24 @@
       ];
       var foot = h('div', { class: 'tile__foot' }, meta, chevLink(r.url, 'View on GitHub'));
       var viz = f.visual && VISUALS[f.visual] ? h('div', { class: 'tile__viz' }, VISUALS[f.visual]()) : null;
+      
+      // Screenshots gallery if available
+      var shots = null;
+      if (f.screenshots && f.screenshots.length) {
+        var gallery = h('div', { class: 'tile__shots' });
+        f.screenshots.forEach(function (src) {
+          gallery.appendChild(h('img', { class: 'tile__shot', src: src, alt: f.title + ' screenshot', loading: 'lazy' }));
+        });
+        shots = gallery;
+      }
 
       var tile;
       if (f.wide) {
         tile = h('article', { class: cls },
           h('div', { class: 'tile__text' }, text, foot),
-          viz);
+          shots || viz);
       } else {
-        tile = h('article', { class: cls }, text, viz, foot);
+        tile = h('article', { class: cls }, text, shots || viz, foot);
       }
       grid.appendChild(tile);
     });

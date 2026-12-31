@@ -584,6 +584,32 @@ button {
   margin-top: 14px;
 }
 
+/* Screenshots gallery ---------------------------------------------- */
+.tile__shots {
+  margin-top: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.tile__shot {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  border: 1px solid var(--hairline);
+  box-shadow: var(--shadow);
+  transition: transform 0.3s var(--ease), box-shadow 0.3s var(--ease);
+}
+
+.tile:hover .tile__shot {
+  transform: scale(1.02);
+  box-shadow: var(--shadow-hover);
+}
+
+.tile--dark .tile__shot {
+  border-color: var(--hairline-dark);
+}
+
 /* Language dot ---------------------------------------------------- */
 .dot {
   display: inline-block;

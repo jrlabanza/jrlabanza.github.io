@@ -67,6 +67,7 @@ window.PORTFOLIO_CONTENT = {
         'One home for my own studios: Image (Qwen-Image-2.1 and Iris-3B Turbo), Voice (Qwen3-TTS, Chatterbox and Fish Audio Drama-3 for directed multi-speaker scenes), Video (LTX-2.5 and MiniMax H3, with storyboards, an automatic quality check, off-screen voice lines and a built-in editor), Music (YuE2) and Forge. The hub starts each one on demand in its own Docker container and runs every heavy job through one GPU queue, so a laptop card never runs out of memory. The Sandbox lets anyone in the team upload a tool they built with ChatGPT or Gemini, edit it in the browser and publish it to its own versioned link, isolated from the hub and recorded end to end. New users get a guided tour of the hub and of every studio, offered on their first visit and replayable from a Tours page.',
       stack: ['Python', 'FastAPI', 'Docker', 'ComfyUI', 'React', 'CUDA'],
       visual: 'hub',
+      screenshots: ['img/shots/ai-studio-hub-home.png', 'img/shots/ai-studio-hub-studio.png', 'img/shots/ai-studio-hub-library.png'],
       wide: true,
       theme: 'dark',
     },
@@ -78,6 +79,7 @@ window.PORTFOLIO_CONTENT = {
         'YuE2 music generation with symbolic planning: write the lyrics and the style, edit the score it plans, then render the whole song with vocals on an 8 or 16 GB card. Part of the AI Studio Hub.',
       stack: ['Python', 'PyTorch', 'YuE2', 'Docker'],
       visual: 'music',
+      screenshots: ['img/shots/music-generator.png'],
     },
     {
       repo: 'bracket.gg',
@@ -87,6 +89,7 @@ window.PORTFOLIO_CONTENT = {
         'Registration, seeding with byes, double-elimination brackets with grand-final reset, live set reporting and standings. It autosaves to the browser, exports JSON and needs no server.',
       stack: ['JavaScript', 'Single file', 'localStorage'],
       visual: 'bracket',
+      screenshots: ['img/shots/bracket-gg.png'],
     },
     {
       repo: 'office-trivia-web-game',
