@@ -2,8 +2,9 @@
 // js/data.js (generated from the GitHub API); this file only holds the words.
 window.PORTFOLIO_CONTENT = {
   hero: {
+    eyebrow: 'AI & Full-Stack Developer',
     intro:
-      'Full-stack developer building a local AI studio suite - image, voice, video and music, sharing one 8 GB graphics card - alongside web apps, mobile tools for Android tablets and Windows handhelds, and systems for running a room.',
+      'Full-stack developer focused on applied AI: local generative AI studios for image, voice, video and music that share one 8 GB graphics card, agentic AI tooling for production teams, and the web apps, mobile tools and event systems around them.',
   },
 
   // Projects from a second GitHub account (see scripts/fetch-work.mjs and js/work.js).
@@ -11,7 +12,7 @@ window.PORTFOLIO_CONTENT = {
     eyebrow: 'Professional work',
     headline: 'Built at Parallaxx.',
     intro:
-      'Internal tools and platforms from the Parallaxx GitHub account: temporary traffic management engineering, risk engines, GIS, data platforms and AI agent tooling. The repositories are private, so this is the summary view.',
+      'AI agent tooling first: an agent command center for Claude Code workflows, a skill builder that turns employee profiles into ready-to-use agent definitions, and an MCP server connecting Copilot Studio to live business data - alongside temporary traffic management engineering, risk engines, GIS and data platforms from the Parallaxx GitHub account. The repositories are private, so this is the summary view.',
     // Shown as cards, in this order. Everything else in js/work.js is listed compactly below them.
     featured: [
       'agentic-dashboard',
@@ -38,7 +39,7 @@ window.PORTFOLIO_CONTENT = {
       'agentic-dashboard':
         'Parallaxx Agent Command Center: a web dashboard for managing Claude Code agentic workflows.',
       'skill-builder':
-        'A guided wizard that turns an employee's Azure AD profile and answers into ready-to-use AI agent and skill definitions for popular AI platforms.',
+        'A guided wizard that turns an employee\'s Azure AD profile and answers into ready-to-use AI agent and skill definitions for popular AI platforms.',
       'project-nexus': 'Parallaxx HRIS, built on Next.js 16 and Postgres.',
       trace: 'TRACE, the TTM Risk Assessment and Control Engine. An internal Parallaxx tool.',
       'basemap-builder':
@@ -204,8 +205,8 @@ window.PORTFOLIO_CONTENT = {
     { group: 'Front end', items: ['React', 'Next.js', 'Vite', 'HTML', 'CSS', 'TypeScript'] },
     { group: 'Back end', items: ['Python', 'FastAPI', 'Node.js', 'MySQL', 'ASP.NET', 'C#'] },
     {
-      group: 'Generative AI',
-      items: ['ComfyUI', 'Stable Diffusion', 'LoRA', 'PyTorch', 'CUDA'],
+      group: 'AI and ML',
+      items: ['ComfyUI', 'Stable Diffusion', 'LoRA', 'PyTorch', 'CUDA', 'MCP', 'Agentic workflows', 'Prompt engineering'],
     },
     { group: 'Ops and tooling', items: ['Docker', 'Docker Compose', 'Linux', 'systemd', 'PM2', 'Shell', 'PowerShell'] },
   ],

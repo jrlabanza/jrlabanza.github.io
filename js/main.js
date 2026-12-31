@@ -83,8 +83,9 @@
   // ---------------------------------------------------------------- hero
   function renderHero() {
     var name = profile.name || 'Jorelle Labanza';
+    var tagline = (C.hero && C.hero.eyebrow) || profile.bio || 'Software Developer';
     $$('[data-bind="name"]').forEach(function (el) { el.textContent = name + '.'; });
-    $$('[data-bind="bio"]').forEach(function (el) { if (profile.bio) el.textContent = profile.bio; });
+    $$('[data-bind="bio"]').forEach(function (el) { el.textContent = tagline; });
     $$('[data-bind="avatar"]').forEach(function (el) {
       if (profile.avatarUrl) el.src = profile.avatarUrl;
       el.alt = 'Portrait of ' + name;
@@ -92,7 +93,7 @@
     $$('[data-bind="profile-url"]').forEach(function (el) { if (profile.url) el.href = profile.url; });
     var intro = $('[data-bind="hero-intro"]');
     if (intro && C.hero && C.hero.intro) intro.textContent = C.hero.intro;
-    document.title = name + ' — ' + (profile.bio || 'Software Developer');
+    document.title = name + ' — ' + tagline;
   }
 
   // ---------------------------------------------------------------- stats
