@@ -115,6 +115,24 @@ window.PORTFOLIO_CONTENT = {
       stack: ['Python', 'PyTorch', 'SDXL'],
       visual: 'lora',
     },
+    {
+      repo: 'PadResolution',
+      title: 'PadResolution.',
+      tagline: 'Resolution and DPI changer for the POCO Pad M1.',
+      body:
+        'A lightweight Android app that lets you change the display resolution and DPI on the POCO Pad M1 without needing a computer. Useful for optimizing performance or getting a sharper display.',
+      stack: ['Kotlin', 'Android'],
+      visual: 'mobile',
+    },
+    {
+      repo: 'Legion-Go-Media-Hub',
+      title: 'Legion Go Media Hub.',
+      tagline: 'Controller- and touch-driven media centre for Windows handhelds.',
+      body:
+        'A lightweight media centre for the Lenovo Legion Go and other Windows handhelds, driven entirely by a game controller or touchscreen. Includes Controller Media (full-screen hub for videos, music, pictures, web browser and YouTube TV), ControllerHome (background helper for the Home button), and ControllerTouch (on-screen virtual controller).',
+      stack: ['C#', 'Windows', 'SDL'],
+      visual: 'handheld',
+    },
   ],
 
   // Each repository belongs to one lane. Unlisted repositories are still shown
@@ -167,6 +185,16 @@ window.PORTFOLIO_CONTENT = {
         'floppybird-group',
       ],
     },
+    {
+      title: 'Mobile and handhelds.',
+      body:
+        'Apps for Android tablets and Windows gaming handhelds, from resolution tools to controller-driven media centres.',
+      icon: 'device',
+      repos: [
+        'PadResolution',
+        'Legion-Go-Media-Hub',
+      ],
+    },
   ],
 
   stack: [
@@ -208,6 +236,8 @@ window.PORTFOLIO_CONTENT = {
       'NovelAI-style Vibe Transfer and Precise Reference inside the txt2img tab, via IP-Adapter.',
     'sd-ipadapter-compat':
       'Makes IP-Adapter work on Forge Neo without giving up SageAttention 2 speed.',
+    'PadResolution': 'Resolution and DPI changer for the POCO Pad M1.',
+    'Legion-Go-Media-Hub': 'Controller- and touch-driven media centre for Windows handhelds.',
     'jrlabanza.github.io': 'Static site hosted on GitHub Pages.',
     'memories-react-client': 'React client for the Memories app.',
     'memories-react-api': 'Node API for the Memories app.',
