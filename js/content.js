@@ -38,7 +38,7 @@ window.PORTFOLIO_CONTENT = {
       'agentic-dashboard':
         'Parallaxx Agent Command Center: a web dashboard for managing Claude Code agentic workflows.',
       'skill-builder':
-        'A guided wizard that turns an employee’s Azure AD profile and answers into ready-to-use AI agent and skill definitions for Claude, ChatGPT, Gemini and Copilot.',
+        'A guided wizard that turns an employee's Azure AD profile and answers into ready-to-use AI agent and skill definitions for popular AI platforms.',
       'project-nexus': 'Parallaxx HRIS, built on Next.js 16 and Postgres.',
       trace: 'TRACE, the TTM Risk Assessment and Control Engine. An internal Parallaxx tool.',
       'basemap-builder':
@@ -64,7 +64,7 @@ window.PORTFOLIO_CONTENT = {
       title: 'AI Studio Hub.',
       tagline: 'Five local AI studios, one 8 GB card - and a Sandbox to share what you build.',
       body:
-        'One home for my own studios: Image (Qwen-Image-2.1 and Iris-3B Turbo), Voice (Qwen3-TTS, Chatterbox and Fish Audio Drama-3 for directed multi-speaker scenes), Video (LTX-2.5 and MiniMax H3, with storyboards, an automatic quality check, off-screen voice lines and a built-in editor), Music (YuE2) and Forge. The hub starts each one on demand in its own Docker container and runs every heavy job through one GPU queue, so a laptop card never runs out of memory. The Sandbox lets anyone in the team upload a tool they built with ChatGPT or Gemini, edit it in the browser and publish it to its own versioned link, isolated from the hub and recorded end to end. New users get a guided tour of the hub and of every studio, offered on their first visit and replayable from a Tours page.',
+        'One home for my own studios: Image, Voice (for directed multi-speaker scenes), Video (with storyboards, an automatic quality check, off-screen voice lines and a built-in editor), Music and Forge. The hub starts each one on demand in its own Docker container and runs every heavy job through one GPU queue, so a laptop card never runs out of memory. The Sandbox lets anyone in the team upload a tool they built with an AI assistant, edit it in the browser and publish it to its own versioned link, isolated from the hub and recorded end to end. New users get a guided tour of the hub and of every studio, offered on their first visit and replayable from a Tours page.',
       stack: ['Python', 'FastAPI', 'Docker', 'ComfyUI', 'React', 'CUDA'],
       visual: 'hub',
       screenshots: ['img/shots/ai-studio-hub-home.png', 'img/shots/ai-studio-hub-studio.png', 'img/shots/ai-studio-hub-library.png'],
@@ -76,8 +76,8 @@ window.PORTFOLIO_CONTENT = {
       title: 'Music Studio.',
       tagline: 'Lyrics and a style in. A full song out.',
       body:
-        'YuE2 music generation with symbolic planning: write the lyrics and the style, edit the score it plans, then render the whole song with vocals on an 8 or 16 GB card. Part of the AI Studio Hub.',
-      stack: ['Python', 'PyTorch', 'YuE2', 'Docker'],
+        'AI music generation with symbolic planning: write the lyrics and the style, edit the score it plans, then render the whole song with vocals on an 8 or 16 GB card. Part of the AI Studio Hub.',
+      stack: ['Python', 'PyTorch', 'Docker'],
       visual: 'music',
       screenshots: ['img/shots/music-generator.png'],
     },
@@ -94,7 +94,7 @@ window.PORTFOLIO_CONTENT = {
     {
       repo: 'office-trivia-web-game',
       title: 'Online Trivia.',
-      tagline: 'Kahoot-style multiplayer for your LAN.',
+      tagline: 'Live multiplayer trivia for your LAN.',
       body:
         'Players join from their phones with a six-digit PIN, answer timed questions for speed-based points and race for the podium. A built-in editor handles quizzes, images and music; a one-command Linux installer does the rest.',
       stack: ['Node.js', 'Multiplayer', 'systemd'],
@@ -177,7 +177,7 @@ window.PORTFOLIO_CONTENT = {
     {
       title: 'Games and events.',
       body:
-        'Tools for running a room: tournament brackets, LAN trivia, a duck race, a wheel of names and a Pokémon battle simulator.',
+        'Tools for running a room: tournament brackets, LAN trivia, a duck race, a wheel of names and a turn-based battle simulator.',
       icon: 'trophy',
       repos: [
         'bracket.gg',
@@ -205,7 +205,7 @@ window.PORTFOLIO_CONTENT = {
     { group: 'Back end', items: ['Python', 'FastAPI', 'Node.js', 'MySQL', 'ASP.NET', 'C#'] },
     {
       group: 'Generative AI',
-      items: ['ComfyUI', 'MiniMax H3', 'LTX-2.5', 'Qwen-Image', 'Qwen3-TTS', 'Stable Diffusion', 'LoRA', 'PyTorch', 'CUDA'],
+      items: ['ComfyUI', 'Stable Diffusion', 'LoRA', 'PyTorch', 'CUDA'],
     },
     { group: 'Ops and tooling', items: ['Docker', 'Docker Compose', 'Linux', 'systemd', 'PM2', 'Shell', 'PowerShell'] },
   ],
@@ -213,7 +213,7 @@ window.PORTFOLIO_CONTENT = {
   // One line per year. Years without a line still render with their repositories.
   timeline: {
     2018: 'Joined GitHub.',
-    2020: 'First React apps, a React, Node and MySQL template, and a Pokémon simulator built on ASP.NET.',
+    2020: 'First React apps, a React, Node and MySQL template, and a turn-based battle simulator built on ASP.NET.',
     2021: 'The Memories app, split into a React client and a Node API, plus a Next.js starter.',
     2022: 'PIPE, a React-based performance improvement plan system, and an Angular starter.',
     2023: 'A group fork of Floppy Bird.',
@@ -226,11 +226,11 @@ window.PORTFOLIO_CONTENT = {
   descriptions: {
     'ai-studio-hub':
       'One home for local AI studios - image, voice, video, music and Forge - sharing one graphics card.',
-    'music-generator': 'YuE2 songs from lyrics and a style, with an editable score.',
+    'music-generator': 'AI-generated songs from lyrics and a style, with an editable score.',
     'forge-neo-toolkit':
       'Sixteen custom Forge Neo extensions covering describe, generate, judge, curate, fix and finalize.',
     'office-trivia-web-game':
-      'Self-hosted, Kahoot-style multiplayer trivia for your local network.',
+      'Self-hosted, live multiplayer trivia for your local network.',
     'sd-prompt-enhancer':
       'Guided prompt builder and reference-image tagger for Illustrious-XL and NoobAI on Forge.',
     'sd-lora-trainer':
