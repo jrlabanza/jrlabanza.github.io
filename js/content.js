@@ -83,7 +83,7 @@ window.PORTFOLIO_CONTENT = {
     },
     {
       repo: 'bracket.gg',
-      title: 'BRACKET.GG.',
+      title: 'Tournament Bracket.',
       tagline: 'A tournament platform in one HTML file.',
       body:
         'Registration, seeding with byes, double-elimination brackets with grand-final reset, live set reporting and standings. It autosaves to the browser, exports JSON and needs no server.',
