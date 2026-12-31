@@ -3,7 +3,7 @@
 window.PORTFOLIO_CONTENT = {
   hero: {
     intro:
-      'Full-stack developer building a local AI studio suite - image, voice, video and music, sharing one 8 GB graphics card - alongside web apps and tools for running a room.',
+      'Full-stack developer building a local AI studio suite - image, voice, video and music, sharing one 8 GB graphics card - alongside web apps, mobile tools for Android tablets and Windows handhelds, and systems for running a room.',
   },
 
   // Projects from a second GitHub account (see scripts/fetch-work.mjs and js/work.js).
