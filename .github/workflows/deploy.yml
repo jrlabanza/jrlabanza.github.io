@@ -4,8 +4,8 @@ on:
   push:
     branches: [main]
   schedule:
-    # Refresh the GitHub data every Monday at 03:00 UTC.
-    - cron: '0 3 * * 1'
+    # Refresh the GitHub data daily at 03:00 UTC so new repos show up quickly.
+    - cron: '0 3 * * *'
   workflow_dispatch:
 
 permissions:
