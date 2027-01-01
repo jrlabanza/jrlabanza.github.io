@@ -4,7 +4,7 @@ window.PORTFOLIO_CONTENT = {
   hero: {
     eyebrow: 'AI & Full-Stack Developer',
     intro:
-      'Full-stack developer focused on applied AI: local generative AI studios for image, voice, video and music that share one 8 GB graphics card, agentic AI tooling for production teams, and the web apps, mobile tools and event systems around them.',
+      'I build applied AI that runs on real hardware. Local generative AI studios for image, voice, video and music - all on one 8 GB graphics card. Plus agentic tooling, web apps and mobile tools around them.',
   },
 
   // Projects from a second GitHub account (see scripts/fetch-work.mjs and js/work.js).
